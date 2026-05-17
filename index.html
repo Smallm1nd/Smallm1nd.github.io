@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме - Junior Go Разработчик</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 20px;
+        }
+        .header-table {
+            display: table;
+            width: 100%;
+        }
+        .header-cell {
+            display: table-cell;
+            vertical-align: bottom;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 14px;
+            color: #64748b;
+        }
+        h1 {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #2563eb;
+            font-weight: 600;
+        }
+        .contacts-list {
+            list-style: none;
+            margin-top: 5px;
+        }
+        .contacts-list li {
+            margin-bottom: 3px;
+        }
+        .contacts-list a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .contacts-list a:hover {
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 35px;
+        }
+        h2 {
+            font-size: 18px;
+            color: #1e293b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+        }
+        .skills-grid {
+            display: table;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .skills-row {
+            display: table-row;
+        }
+        .skills-category {
+            display: table-cell;
+            font-weight: bold;
+            width: 30%;
+            padding: 6px 0;
+            color: #475569;
+            font-size: 15px;
+        }
+        .skills-list {
+            display: table-cell;
+            padding: 6px 0;
+            color: #334155;
+            font-size: 15px;
+        }
+        .project-card {
+            margin-bottom: 20px;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+        }
+        .project-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+        .project-tech {
+            font-size: 13px;
+            color: #2563eb;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .project-bullets {
+            list-style-type: square;
+            margin-left: 20px;
+            font-size: 14px;
+            color: #334155;
+        }
+        .project-bullets li {
+            margin-bottom: 5px;
+        }
+        p.description {
+            font-size: 15px;
+            color: #334155;
+            margin-bottom: 10px;
+        }
+        .edu-item {
+            margin-bottom: 15px;
+        }
+        .edu-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #1e293b;
+        }
+        .edu-desc {
+            font-size: 14px;
+            color: #475569;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="header-table">
+            <div class="header-cell">
+                <h1>Renat / Smallm1nd</h1>
+                <div class="subtitle">Junior Go Developer</div>
+            </div>
+            <div class="header-cell header-right">
+                <ul class="contacts-list">
+                    <li>Telegram: <a href="https://t.me/твой_юзернейм" target="_blank">@Smallm1nd</a></li>
+                    <li>GitHub: <a href="https://github.com/Smallm1nd" target="_blank">github.com/Smallm1nd</a></li>
+                    <li>Email: <a href="mailto:твой_email@example.com">Smallm1ndw@gmail.com</a></li>
+                    <li>Локация: Россия / Удаленно</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section id="summary">
+        <h2>О себе</h2>
+        <p class="description">
+            Увлеченный бэкенд-разработчик с упором на системное программирование, высокопроизводительные распределенные системы и сетевые протоколы. Обладаю глубоким пониманием работы многопоточности (Concurrency) в Go. Активно изучаю архитектуру ЭВМ, низкоуровневые механизмы управления памятью и выполнение процессов под капотом операционных систем. Готов к выполнению сложных технических задач и прохождению хардкорных тестовых заданий.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Технические навыки</h2>
+        <div class="skills-grid">
+            <div class="skills-row">
+                <div class="skills-category">Языки программирования</div>
+                <div class="skills-list">Go (Golang), C, SQL, Ассемблер (x86-64, базовое понимание)</div>
+            </div>
+            <div class="skills-row">
+                <div class="skills-category">Сетевые технологии</div>
+                <div class="skills-list">TCP/IP, HTTP, бинарный протокол Peer Wire (BitTorrent), Bencode парсинг</div>
+            </div>
+            <div class="skills-row">
+                <div class="skills-category">Параллелизм и Concurrency</div>
+                <div class="skills-list">Горутины (Goroutines), Каналы (Channels), синхронизация примитивов</div>
+            </div>
+            <div class="skills-row">
+                <div class="skills-category">Инструменты и Среда</div>
+                <div class="skills-list">Docker (базовые навыки контейнеризации), Git, Linux / WSL окружение</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Ключевые проекты</h2>
+        <div class="project-card">
+            <div class="project-title">sBitTorrent — Асинхронный BitTorrent-клиент с нуля</div>
+            <div class="project-tech">Стек: Go (Golang), TCP/IP, net/http, Бинарная сериализация, Криптография (SHA-1)</div>
+            <ul class="project-bullets">
+                <li>Разработал с нуля асинхронный движок для загрузки данных в P2P-сети, реализующий спецификацию протокола BitTorrent.</li>
+                <li>Реализовал сложную многопоточную архитектуру (Pool of Workers) с использованием горутин и каналов для конкурентной обработки кусков файла и распределения задач.</li>
+                <li>Написал парсер бинарного протокола Peer Wire Protocol: побайтовая сборка/разборка сообщений, управление состояниями пиров (Choke/Unchoke/Interested), мультиплексирование запросов блоками по 16 КБ (Pipeling) с контролем бэклога.</li>
+                <li>Интегрировал криптографическую верификацию целостности скачанных кусков данных с помощью контрольных сумм SHA-1.</li>
+                <li>Интегрировал кастомный декодер Bencode для извлечения метаданных из .torrent-файлов и расчёта InfoHash.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Самообразование и профильное обучение</h2>
+        <div class="edu-item">
+            <div class="edu-title">Компьютерные системы: архитектура и программирование (CS:APP)</div>
+            <div class="edu-desc">Глубокое изучение низкоуровневой архитектуры ЭВМ по книге Р. Брайанта и Д. О’Халларона: представление данных в памяти, оптимизация кода с учетом кэш-памяти процессора, предсказание ветвлений, основы трансляции кода в ассемблерные инструкции.</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-title">Математический анализ и высшая алгебра</div>
+            <div class="edu-desc">Уверенное владение аппаратом дифференциального и интегрального исчисления (вычисление сложных производных, интегрирование подстановкой).</div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
